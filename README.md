@@ -123,7 +123,7 @@ jfet-analyzer/
 
 ## Validation
 
-ดูตารางตรวจ J1–J6 และการคำนวณมือได้ที่ [`docs/validation.md`](docs/validation.md)
+ดูตารางตรวจ J1–J6 และการคำนวณมือได้ที่ `docs/validation.md` (อยู่ใน repo นี้)
 
 ## Git / Submission
 
