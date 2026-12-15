@@ -130,7 +130,7 @@ jfet-analyzer/
 สร้าง GitHub repository ใหม่ (ว่าง) แล้ว push จากเครื่องนี้:
 
 ```powershell
-git remote add origin https://github.com/<YOUR_USERNAME>/jfet-analyzer.git
+git remote add origin https://github.com/GTThanakrit/jfet-analyzers.git
 git push -u origin main
 git rev-parse HEAD
 ```
