@@ -130,7 +130,7 @@ jfet-analyzer/
 สร้าง GitHub repository ใหม่ (ว่าง) แล้ว push จากเครื่องนี้:
 
 ```powershell
-git remote add origin https://github.com/GTThanakrit/DC-Circuit-Calculator.git
+git remote add origin https://github.com/GTThanakrit/<your-jfet-analyzer-repo>.git
 git push -u origin main
 git rev-parse HEAD
 ```
